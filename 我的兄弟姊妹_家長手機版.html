@@ -1,0 +1,127 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>我的兄弟姊妹｜家庭練習</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203f44;background:radial-gradient(#d4e7de 1px,transparent 1.5px) 0 0/21px 21px,#f4faf4;font:700 20px/1.55 "Microsoft JhengHei",sans-serif}header,main{width:min(960px,94%);margin:auto}header,.row,nav,button,summary{display:flex;align-items:center;gap:12px}header{padding:27px 0;font-size:clamp(19px,3vw,28px)}header b{background:#14766c;color:white;padding:6px 12px;border-radius:12px;font-size:16px}header span{margin-left:auto;color:#895607;background:#ffedb7;padding:6px 16px;border-radius:30px;font-size:19px}nav{gap:8px;margin-bottom:22px}nav div{flex:1;background:#e3eee8;color:#546b69;padding:12px 5px;text-align:center;border-radius:17px;font-size:18px}nav b,.num{display:inline-grid;place-items:center;border-radius:50%;background:white;width:32px;height:32px;margin-right:7px}nav .now,.primary{background:#10786d;color:white}nav .now b{color:#10786d;background:#ffdf86}nav .done{background:#cbecdc;color:#12675a}
+article{border-radius:28px;background:white;box-shadow:0 7px 0 #d9e9e0,0 14px 40px #214e4110;overflow:hidden;border:2px solid #d6e8df}.hero{position:relative;background:#dcf4ee;padding:32px 4%;isolation:isolate}.hero svg{position:absolute;bottom:0;right:0;width:40%;max-height:100%;z-index:-1}h1,h2,p{margin:0}h1{font-size:clamp(30px,4vw,44px);margin-top:10px}em{color:#ae4d1f;font-style:normal;border-bottom:5px solid #ffc663}p{font-size:26px;margin-top:7px}.tag{display:inline-block;background:white;border-radius:30px;padding:5px 15px;color:#10675e;font-size:18px}.pad{padding:28px 4%}button,summary,a{cursor:pointer;font:inherit}button{border:2px solid transparent;justify-content:center;background:#e8f4f1;color:#12675e;padding:13px 21px;border-radius:16px;font-size:23px;min-height:60px}button:hover:enabled{filter:brightness(.96);border-color:#297c70}button:active:enabled{transform:translateY(2px)}button:disabled{background:#ebefee;color:#71827f;cursor:default}.row{flex-wrap:wrap}.row button{flex:1}.record{background:#ffe8df;color:#a53e27}.record:before{content:'';width:17px;height:17px;border-radius:50%;background:#e65641}.stop:before{border-radius:3px}.bottom{margin-top:23px;border-top:2px dashed #dfebe5;padding-top:20px;justify-content:space-between}.bottom button{flex:0 1 auto;min-width:210px}small,details{font-size:16px;color:#526d6b}details{margin:24px 8px}summary{display:list-item}audio{max-width:100%;height:46px}a{color:#11665d}.answer{width:100%;margin:14px 0;justify-content:start;text-align:left;background:#f8fbfa;border-color:#d8e7e3;color:#203f44;font-size:clamp(21px,3vw,28px)}.num{flex:none;background:#deeee8;font-size:20px}.answer.good{background:#d0f3df;color:#115b3b;border-color:#239660}.answer.bad{background:#fff0db;color:#9a440e}.quiz h2{font-size:clamp(26px,3.4vw,35px);margin:22px 0}.quiz .tag{background:#dcf4ee}.right{margin-left:auto}progress{width:100%;height:14px;accent-color:#168477}#msg{font-size:21px;color:#925022;margin-top:12px}.center{text-align:center;padding:40px 5%}.center button{margin:25px auto 0}#feedback{flex:1;min-width:180px}
+@media(max-width:740px){header{padding:14px 0;gap:6px}header b,header span{font-size:14px;padding:5px 8px}nav div{font-size:14px;padding:7px 2px}nav b{display:grid;margin:0 auto 4px;width:26px;height:26px}nav{gap:4px;margin-bottom:12px}.hero{padding:20px 4%}.hero svg{width:32%}p{font-size:21px;max-width:70%}.pad{padding:18px 4%}.bottom button{width:100%}button{font-size:19px;padding:11px 7px;gap:6px}.row{gap:7px}.tag,small{font-size:15px}.hero h1{font-size:clamp(23px,6vw,32px)}.quiz .row{font-size:16px}.quiz h2{margin:12px 0}.answer{margin:10px 0}#feedback{min-width:100%}}
+[hidden]{display:none!important}input,select{font:inherit;border:2px solid #94bdb3;background:white;color:#203f44;padding:12px;border-radius:14px;min-width:0;max-width:100%}#name{width:65%;font-size:26px}#entry,#tools{padding:12px 0}#entry button,#tools button,dialog button{font-size:17px;min-height:44px;padding:8px 13px;flex:0 1 auto}#entry select{font-size:16px;max-width:min(100%,340px)}#warning,#error,strong{color:#a13a22}.speaking{background:#fff1bd!important;outline:3px solid #ffbe48;border-radius:12px}dialog{width:min(1120px,97%);border:none;border-radius:24px;padding:24px;color:inherit;max-height:92dvh}dialog::backdrop{background:#112f35aa}#auth{max-width:490px;margin:18px auto}#auth input{width:100%}#auth p{margin-bottom:15px}table{width:100%;border-collapse:collapse;font-size:17px;text-align:left}th,td{padding:10px;border-bottom:1px solid #c7ded9}th{background:#def1eb;white-space:nowrap}tr:nth-child(even){background:#f4f9f7}.scroll{overflow:auto;margin:14px 0;max-height:45vh}th{position:sticky;top:0}td button{white-space:nowrap}#wrong{width:22px;height:22px}#items td:nth-child(2){min-width:200px}#who{overflow-wrap:anywhere}#entry{margin-top:14px}#entry .row{margin:8px 0}@media(max-width:600px){#name{width:100%}dialog{padding:12px}.hero p{font-size:18px}}
+.review{background:#f7fbfa}.intro{padding:20px;border-radius:20px;background:#dff5ed}.intro p{font-size:clamp(20px,3vw,28px);max-width:none}.tabs,.ending{margin:18px 0}.reviewGroup h2{font-size:24px;margin:26px 0 12px}.reviewGroup small{display:block}.reviewItem{background:white;border:1px solid #cce3dc;border-radius:18px;padding:18px;margin:12px 0;overflow-wrap:anywhere}.reviewItem h3{font-size:clamp(21px,3vw,27px);margin:10px 0}.result{margin-left:auto;border-radius:22px;padding:3px 12px;color:#12634b;background:#def5ea}.retry{border:2px solid #efbf97}.retry .result{background:#ffeddf;color:#982e19}.solution{color:#125d46;background:#e2f7ee;border-radius:12px;padding:10px;margin-top:12px}.later,.hint{font-size:18px;margin-top:8px;color:#516867}.sharebox{margin:24px 0 8px;padding:18px;background:#fff4d8;border-radius:16px}.sharebox button{margin-top:12px;background:white}button{touch-action:manipulation}body{padding-bottom:env(safe-area-inset-bottom)}audio{min-width:0}#tools{overflow-wrap:anywhere}#voice{min-width:0}@media(max-width:540px){.reviewItem{padding:14px}.review .row button{font-size:18px;padding:10px 4px}.reviewGroup h2{font-size:22px}.review .intro{padding:14px}.review .tag{font-size:17px}.review .row{gap:5px}.reviewItem small{font-size:14px}.reviewItem .result{font-size:16px}#tools button{font-size:15px;padding:8px}#tools b{max-width:100%}#entry select{width:100%}.hero svg{max-height:125px}.quiz .row{font-size:15px}.quiz #say{font-size:17px;min-height:48px}header{flex-wrap:wrap}nav div{font-size:13px}#log audio{width:100%}}</style>
+<header><b>國語 L2</b>我的兄弟姊妹<span id="stars"></span></header><main><div id="warning" role="alert"></div><div class="row" id="tools" hidden><b id="who"></b><button id="transfer" class="right">匯出我的紀錄</button><button id="leave">換人</button></div><nav></nav><article></article><section id="entry"><div class="row"><label for="voice">朗讀聲音</label><select id="voice"></select><button id="sample">試聽</button></div><small id="soundmsg"></small></section><details><summary>我的錄音與答題紀錄</summary><div id="log"></div>錄音只留在本頁。重新整理或關閉前，請先下載想保留的錄音。</details></main>
+<template id="bear"><svg viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg">
+<circle cx="199" cy="139" r="121" fill="#fff3bd"/><path fill="#9bd4ad" d="M0 230Q90 143 197 216Q275 137 360 166V230"/><path fill="#63b699" d="M199 230Q310 168 360 203V230"/>
+<g fill="#ffbb32"><path id="shine" d="M55 55q3 17 16 19-13 2-16 19-3-17-16-19 13-2 16-19"/><use href="#shine" x="259" y="23"/><use href="#shine" transform="translate(21 88) scale(.65)"/></g>
+<g stroke="#643e29" stroke-width="5" fill="#e9a765" stroke-linejoin="round"><circle cx="128" cy="63" r="30"/><circle cx="249" cy="63" r="30"/><g fill="#fbcb9a" stroke="none"><circle cx="128" cy="63" r="16"/><circle cx="249" cy="63" r="16"/></g><rect x="98" y="40" width="181" height="144" rx="72"/><ellipse cx="188" cy="128" rx="39" ry="30" fill="#fff1d6" stroke="none"/><g fill="#563525" stroke="none"><ellipse cx="149" cy="101" rx="6" ry="8"/><ellipse cx="227" cy="101" rx="6" ry="8"/><ellipse cx="188" cy="117" rx="10" ry="7"/></g><path d="M178 131q10 13 20 0" fill="none" stroke-linecap="round"/><path d="M122 121h13m106 0h13" stroke="#f48566" stroke-width="12" stroke-linecap="round"/>
+<path d="M84 155Q139 144 188 174Q223 146 292 155L278 224H101Z" fill="white"/><path d="M75 163Q130 157 188 182Q244 157 301 163L287 227Q229 220 188 236Q146 220 89 227Z" fill="#279993"/><path d="M188 182v48"/><ellipse cx="88" cy="191" rx="21" ry="26"/><ellipse cx="288" cy="191" rx="21" ry="26"/></g><path fill="#ffdc69" d="m139 181 5 10 12 2-9 8 2 11-10-5-10 5 2-11-9-8 12-2z"/></svg></template>
+<script>
+const chapters=[{"page":1,"title":"我的兄弟姊妹","q":[["文意理解","秉哲有一個妹妹。秉哲是妹妹的誰？","哥哥","弟弟","姊姊","秉哲是男生，比妹妹大。"],["詞彙意義","「兄弟」是指哪兩種人？","哥哥和弟弟","姊姊和妹妹","哥哥和妹妹","「兄」就是哥哥。"],["詞彙應用","小文是男生，他有一個哥哥。他們是什麼關係？","兄弟","姊妹","朋友","兩個男生，一個是哥哥，一個是弟弟。"],["文意理解","均安有一個姊姊，還有一個誰？","弟弟","哥哥","妹妹","均安也是哥哥。"],["文意理解","均安是姊姊的誰？","弟弟","哥哥","妹妹","均安是男生，比姊姊小。"],["文意理解","昀宥有一個哥哥。誰的年紀比較大？","哥哥","昀宥","兩人一樣大","哥哥比弟弟早出生。"],["詞彙意義","「姊妹」是指哪兩種人？","姊姊和妹妹","哥哥和弟弟","姊姊和弟弟","兩個人都是女生。"],["詞彙應用","小美有一個妹妹。小美和妹妹是一對什麼？","姊妹","兄弟","母女","小美是妹妹的姊姊。"],["文意理解","課文裡，大家一起玩，有時候很開心，有時候會怎麼樣？","吵架","睡覺","洗澡","想一想，大家意見不同時會發生什麼事？"],["詞彙意義","「吵架」是什麼意思？","生氣地爭來爭去","輪流說謝謝","開心地唱歌","吵架時，兩個人都不開心。"],["詞彙應用","哪兩個人在吵架？","兩人搶球，互相大罵","兩人傳球，笑得很開心","兩人一起收球","找一找，誰在生氣地爭東西？"]]},{"page":15,"title":"大家都想玩","q":[["文意理解","誰買了新玩具？","媽媽","哥哥","姊姊","想想課文第一句。"],["文意理解","看到新玩具，大家都想做什麼？","第一個玩","收好玩具","把玩具送人","大家都想先玩。"],["詞彙意義","「先」做一件事，是什麼意思？","第一個做","最後才做","都不做","想想排在隊伍最前面的人。"],["詞彙應用","老師說：「先洗手，再吃飯。」第一件事要做什麼？","洗手","吃飯","洗碗","找出「先」後面的動作。"],["文意理解","大家決定用什麼方法選出誰先玩？","猜拳","比賽跑步","比身高","大家一起出剪刀、石頭或布。"],["詞彙意義","「輪流」玩是什麼意思？","一個人玩完，換下一個人","一個人一直玩","大家一起搶","每個人都有機會玩。"],["詞彙應用","你和同學輪流盪鞦韆。你玩完了，接著要怎麼做？","下來，換同學玩","繼續坐著，不下來","叫同學回教室","現在輪到同學了。"],["文意理解","課文裡，哪一組人先玩？","哥哥姊姊","弟弟妹妹","我","想想「先給」後面寫了誰。"],["文意理解","哥哥姊姊玩完，然後換誰玩？","弟弟妹妹","我","媽媽","找一找「然後給」後面的稱呼。"],["詞彙意義","「然後」是什麼意思？","接著","一開始","都不做","做好一件事，再做下一件事。"],["詞彙應用","我先放書包，然後交功課，最後放水壺。第二件事是什麼？","交功課","放水壺","放書包","注意「然後」後面的動作。"],["文意理解","課文裡，最後輪到誰玩？","我","哥哥","姊姊","哥哥姊姊和弟弟妹妹都玩過了。"],["詞彙意義","「最後」是指哪一個順序？","排在最末尾","排在最前面","排在正中間","做完這一步，就全部做完了。"],["詞彙應用","我先刷牙，然後吃早餐，最後出門。哪件事排在最後？","出門","刷牙","吃早餐","想一想，吃完早餐才做什麼？"]]},{"page":33,"title":"我們好好說","q":[["文意理解","大家為什麼吵架？","都想第一個玩","都想去睡覺","都想收玩具","大家都想先拿到玩具。"],["文意理解","吵架時，有人大聲說話，還有人怎麼了？","大哭","唱歌","跳舞","想一想，很難過時會怎麼樣？"],["詞彙意義","聽到不好聽的話，覺得「好受傷」，是什麼意思？","心裡很難過","膝蓋流血","肚子餓了","這裡說的是心裡的感覺。"],["詞彙應用","哪一句是在說心裡受傷？","同學笑我，我很難過","我跌倒了，手流血了","我被球打到，腳很痛","想想哪一個人因為別人說的話而難過。"],["文意理解","課文要大家練習「停下來」，接著要做什麼？","好好說","繼續罵人","搶走玩具","想想這一篇的題目。"],["詞彙意義","吵架時「停下來」是什麼意思？","先停止爭吵","越說越大聲","繼續搶東西","先讓自己安靜一下。"],["詞彙應用","我和同學越吵越大聲。我要怎麼做才算停下來？","先不吵，深呼吸","用力拍桌子","大聲叫他走開","找一個可以讓自己冷靜的方法。"],["文意理解","妹妹很兇，「我」有什麼感覺？","害怕","開心","得意","想想看到別人很兇時，心裡會不會怕。"],["詞彙意義","妹妹說「我們好好討論」。「討論」是什麼意思？","你說我聽，一起想辦法","只有我可以說","兩個人都不聽","要聽聽對方的想法。"],["詞彙應用","我和弟弟都想玩車子。哪一句是在邀請弟弟討論？","我們怎麼輪流玩呢？","你走開！","只能我玩！","想一想，哪一句讓弟弟也能說出想法？"],["文意理解","弟弟不跟姊姊玩，姊姊覺得怎麼樣？","生氣","開心","好笑","姊姊很想跟弟弟玩，卻被拒絕了。"],["詞彙意義","「生氣」是什麼感覺？","心裡很氣，想發脾氣","心裡很快樂，想笑","身體很累，想睡覺","想想發脾氣時的心情。"],["詞彙應用","同學搶我的筆，我很生氣。我可以怎麼說？","我很生氣，請還給我。","我很開心，謝謝你。","我很想睡，晚安。","說出真正的感覺和希望對方做的事。"],["文意理解","弟弟大哭時，哥哥怎麼說？","我不知道怎麼辦。","我想吃東西。","我好開心。","哥哥還沒想到辦法。"],["文意理解","弟弟停下來後，提議用什麼方法決定誰先玩？","猜拳","比力氣","比身高","弟弟想用手勢決定順序。"],["詞彙意義","「猜拳」要一起出哪些手勢？","剪刀、石頭、布","拍手、揮手、握手","點頭、搖頭、低頭","想想出拳時喊的口訣。"],["詞彙應用","我和同學想猜拳決定誰先畫畫。我們要怎麼做？","喊完口訣，一起出拳","看完對方的手再出拳","直接搶走畫筆","兩個人要同時出手勢。"]]},{"page":55,"title":"幸福","q":[["文意理解","課文裡，我和兄弟姊妹一起玩，也一起做什麼？","長大","上班","開車","想想從小孩子慢慢變成大人的過程。"],["文意理解","大家都想玩時，可以怎麼做？","猜拳輪流玩","把玩具藏起來","搶走玩具","每個人都要有機會玩。"],["文意理解","吵架時，要先怎麼做？","停下來，好好說","繼續大聲吵","把玩具丟掉","先讓自己冷靜。"],["文意理解","說出自己的感覺後，還要做什麼？","聽別人怎麼想","摀住耳朵","一直自己說","換對方說話了。"],["文意理解","有兄弟姊妹一起玩，「我」覺得怎麼樣？","很幸福","很害怕","很生氣","找找最後一句。"],["詞彙意義","課文裡的「幸福」是什麼感覺？","有人陪伴，心裡很滿足","找不到家人，很害怕","被人罵，心裡很難過","想想和喜歡的人一起玩的心情。"],["詞彙應用","哪一句最適合填入「幸福」？","和姊姊一起玩，我覺得很＿＿。","跌倒流血，我的腳很＿＿。","跑了十圈，我的腿很＿＿。","想一想，哪一句在說有人陪伴的快樂？"]]}], $=s=>document.querySelector(s),box=$('article'), clips=[], scores=chapters.map(()=>[0,0]);
+let level=0,i=0,rec,timer,live,version=0;
+function bar(){
+$('nav').innerHTML=chapters.map((c,k)=>'<div class="'+(k<level?'done':k===level?'now':'')+'"><b>'+(k<level?'✓':k+1)+'</b>'+c.title+'</div>').join('');
+$('#stars').textContent='⭐ '+scores.reduce((n,a)=>n+a[1],0)+' / 49';
+$('#log').innerHTML=clips.map((a,k)=>'<div class="row" style="margin:14px 0">第 '+chapters[k].page+' 頁 <audio controls src="'+a.url+'"></audio><a download="朗讀第'+chapters[k].page+'頁.'+a.ext+'" href="'+a.url+'">下載錄音</a>　首次答對 '+scores[k].join(' / ')+' 題</div>').join('')||'還沒有錄音。<br>';
+}
+function show(s){hush();document.querySelectorAll('audio').forEach(a=>a.pause());box.innerHTML=s;bar();window.scrollTo(0,0)}
+function read(){
+let c=chapters[level];i=0;
+show('<div class="hero">'+$('#bear').innerHTML+'<span class="tag">第 '+(level+1)+' 關　'+c.title+'</span><h1>翻到課本 <em>第 '+c.page+' 頁</em></h1><p>按下「開始錄音」，<br>'+(level===0?'先說「我是＿＿」，<br>':'')+'把課文念一遍。</p></div><div class="pad"><div class="row"><button class="record" id="mic">開始錄音</button><button id="file">↑ 上傳錄音檔</button><input hidden type="file" accept="audio/*,.m4a,.webm" id="pick"></div><div id="msg" role="status"></div><div class="row bottom"><small id="note">錄好或上傳錄音後，就可以答題囉！</small><button class="primary" id="go" disabled>開始答題　→</button></div></div>');
+let mic=$('#mic'),file=$('#file'),pick=$('#pick'),go=$('#go'),msg=$('#msg');
+function ready(s){msg.textContent=s;mic.disabled=file.disabled=false;mic.classList.remove('stop');mic.textContent=clips[level]?'重新錄音':'開始錄音';go.disabled=!clips[level]}
+function check(blob){
+let v=++version,url=URL.createObjectURL(blob),a=new Audio(),end=false;
+mic.disabled=file.disabled=go.disabled=true;msg.textContent='正在讀取錄音…';
+function done(ok){if(end||version!==v)return;end=true;if(!ok){URL.revokeObjectURL(url);ready('無法播放，請重新錄音或選擇其他音檔。');return}
+if(clips[level])URL.revokeObjectURL(clips[level].url);
+clips[level]={url,ext:blob.name?.match(/\.(mp3|ogg|wav|webm|m4a|aac|mp4|flac)$/i)?.[1]||(/mp4/.test(blob.type)?'m4a':/ogg/.test(blob.type)?'ogg':'webm')};if(!session.pages.includes(c.page))session.pages.push(c.page);save();bar();ready('✓ 錄音已加到本頁，可以聽聽看。');a.controls=true;$('#note').replaceChildren(a)}
+a.oncanplay=()=>done(true);a.onerror=()=>done(false);a.preload='auto';a.src=url;setTimeout(()=>done(false),12000)}
+file.onclick=()=>pick.click();pick.onchange=()=>{if(pick.files[0])check(pick.files[0]);pick.value=''};
+mic.onclick=async()=>{
+if(rec?.state==='recording'){mic.disabled=true;clearInterval(timer);rec.stop();return}
+go.disabled=file.disabled=mic.disabled=true;msg.textContent='請允許使用麥克風。';
+try{live=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(live);let data=[],t=Date.now();rec.ondataavailable=e=>data.push(e.data);rec.onstop=()=>{clearInterval(timer);live.getTracks().forEach(x=>x.stop());check(new Blob(data,{type:rec.mimeType||data[0]?.type}))};rec.start();mic.disabled=false;mic.classList.add('stop');mic.textContent='停止錄音';let tick=()=>msg.textContent='錄音中　'+Math.floor((Date.now()-t)/1000)+' 秒　念完請按「停止錄音」。';tick();timer=setInterval(tick,500)}
+catch{live?.getTracks().forEach(x=>x.stop());ready('無法使用麥克風。請允許錄音，或上傳錄好的音檔。')}};
+go.onclick=()=>{if(clips[level]&&!go.disabled)quiz()}
+}
+function quiz(){
+let c=chapters[level],q=c.q[i],order=[0,1,2],first=true,won=false;
+for(let j=2;j;j--){let n=Math.floor(Math.random()*(j+1));[order[j],order[n]]=[order[n],order[j]]}
+show('<div class="pad quiz"><div class="row"><span class="tag">'+q[0]+'</span>第 '+c.page+' 頁　'+(i+1)+' / '+c.q.length+'<button id="say" class="right">🔊 念題目</button></div><small role="status" id="tts"></small><progress value="'+i+'" max="'+c.q.length+'"></progress><h2>'+q[1]+'</h2>'+order.map((k,j)=>'<button class="answer"><span class="num">'+(j+1)+'</span>'+q[2+k]+'</button>').join('')+'<div class="row bottom"><div id="feedback" role="status">選一個答案。</div><button class="primary" id="next" disabled>'+(i+1<c.q.length?'下一題':level===3?'看成績':'下一關')+'　→</button></div></div>');
+let next=$('#next'),feedback=$('#feedback');
+let index=chapters.slice(0,level).reduce((s,c)=>s+c.q.length,0)+i,record=session.answers[index]={picks:[],heard:0};save();
+let say=$('#say');
+say.onclick=()=>{if(say.textContent.includes('停止')){hush();return}
+record.heard++;save();speak([[q[1],$('h2')],...order.map((k,j)=>['選項'+['一','二','三'][j]+'，'+q[k+2],document.querySelectorAll('.answer')[j]])],say,$('#tts'))};
+document.querySelectorAll('.answer').forEach((b,j)=>b.onclick=()=>{
+if(won||b.disabled)return;record.picks.push(order[j]);save();hush();if(order[j]){first=false;b.disabled=true;b.classList.add('bad');feedback.textContent='再試一次。'+q[5];return}
+won=true;b.classList.add('good');scores[level][0]+=Number(first);scores[level][1]++;bar();$('progress').value=i+1;feedback.textContent=first?'⭐ 答對了！':'⭐ 再試一次就答對了！';next.disabled=false;
+});
+next.onclick=()=>{if(!won)return;next.disabled=true;if(++i<c.q.length)quiz();else if(++level<4)read();else finish()}
+}
+function finish(){
+let correct=session.answers.filter(x=>x.picks[0]===0).length,n=0;
+let body=chapters.map((c,j)=>'<section class="reviewGroup"><h2>第 '+(j+1)+' 關　'+c.title+'<small>課本第 '+c.page+' 頁</small></h2>'+c.q.map(q=>{
+let x=session.answers[n++],ok=x.picks[0]===0;
+return '<div class="reviewItem '+(ok?'rightFirst':'retry')+'"><div class="row"><small>第 '+n+' 題　'+q[0]+'</small><b class="result">'+(ok?'✓ 答對':'✗ 答錯')+'</b></div><h3>'+q[1]+'</h3><div>我選了「'+q[2+x.picks[0]]+'」</div>'+(ok?'':'<div class="later">再試時選了「'+x.picks.slice(1).map(k=>q[2+k]).join('」→「')+'」</div><div class="solution">✓ 正確答案是「'+q[2]+'」</div><div class="hint">想一想　'+q[5]+'</div>')+'</div>'
+}).join('')+'</section>').join('');
+show('<div class="pad review"><div class="intro"><span class="tag">四關完成！</span><h1>一起來檢討</h1><p>第一次答對 '+correct+' 題，答錯 '+(49-correct)+' 題。</p><small>對錯看第一次選的答案。答錯時，看看綠色框裡的正確答案。</small></div><div class="row tabs"><button class="primary" id="every" aria-pressed="true">全部 49 題</button><button id="missed" aria-pressed="false" '+(correct===49?'disabled':'')+'>答錯的 '+(49-correct)+' 題</button></div><div id="list">'+body+'</div><div class="sharebox"><b>給老師看我的紀錄</b><br><small>需要交作業時，請在離開前匯出紀錄交給老師。檔案不含錄音。</small><button id="sendfile">匯出本次紀錄</button></div><div class="row ending"><button id="endgame">結束遊戲</button><button class="primary" id="again">再玩一次</button></div></div>');
+$('nav').hidden=true;
+function filter(wrong){
+document.querySelectorAll('.rightFirst').forEach(el=>el.hidden=wrong);
+document.querySelectorAll('.reviewGroup').forEach(el=>el.hidden=wrong&&!el.querySelector('.retry'));
+for(let id of ['every','missed']){let b=$('#'+id),on=wrong===(id==='missed');b.classList.toggle('primary',on);b.setAttribute('aria-pressed',String(on))}
+}
+$('#every').onclick=()=>filter(false);$('#missed').onclick=()=>filter(true);
+$('#sendfile').onclick=()=>$('#transfer').click();
+function reset(again){
+if(!confirm('離開會清除本次紀錄和錄音。若要保留錄音或匯出紀錄，請先取消並下載。'))return;
+hush();let name=session.name;
+clips.splice(0).forEach(a=>URL.revokeObjectURL(a.url));scores.forEach(pair=>pair.fill(0));level=i=0;version++;session=null;
+$('details').open=false;$('#warning').textContent='';$('#who').textContent='';
+home();$('#name').value=again?name:'';if(again)$('#join').requestSubmit()
+}
+$('#endgame').onclick=()=>reset(false);$('#again').onclick=()=>reset(true)
+}
+const prefix='siblingsL2.v2.',syn=window.speechSynthesis,all=chapters.flatMap(c=>c.q),familyMode=true;
+let session,voiceList=[],talk=0;
+function get(k){try{return localStorage.getItem(k)}catch{return null}}
+function put(k,v){try{localStorage.setItem(k,v);return true}catch{return false}}
+function save(){session.updated=Date.now()}
+function esc(x){return String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
+function voices(){
+voiceList=(syn?.getVoices()||[]).filter(v=>/^(zh|cmn)/i.test(v.lang)&&(/TW/i.test(v.lang)||/台灣|臺灣|Taiwan/i.test(v.name)));
+let rank=v=>/hsiao|hanhan|ya.ting|yating|zhiwei-female|meijia|mei.jia|曉|涵涵|雅婷|美佳|female/i.test(v.name)?(/natural|neural/i.test(v.name)?0:1):/yunJhe|zhiwei|雲哲|志威|zhi.wei/i.test(v.name)?4:2;
+voiceList.sort((a,b)=>rank(a)-rank(b));
+let select=$('#voice');if(select){select.innerHTML='<option value="">自動選擇臺灣女聲</option>'+voiceList.map(v=>'<option value="'+esc(v.name)+'">'+esc(v.name)+'</option>').join('');select.value=voiceList.some(v=>v.name===get(prefix+'voice'))?get(prefix+'voice'):''}
+}
+function hush(){talk++;syn?.cancel();document.querySelectorAll('.speaking').forEach(el=>el.classList.remove('speaking'));if($('#say'))$('#say').textContent='🔊 念題目'}
+function speak(parts,button,out){
+hush();voices();if(!syn||!window.SpeechSynthesisUtterance){out.textContent='無法朗讀，請用支援語音的瀏覽器開啟。';return}
+const voice=voiceList.find(v=>v.name===get(prefix+'voice'))||voiceList[0],token=talk;
+let n=0;button.textContent='■ 停止朗讀';out.textContent=voice?'':'未找到臺灣語音，將嘗試使用系統中文語音。';
+function step(){if(token!==talk)return;
+let p=parts[n++];if(!p){button.textContent=parts.length===1?'試聽':'🔊 念題目';return}
+const u=new SpeechSynthesisUtterance(p[0].replace(/＿+/g,'空格').replace(/「|」/g,''));
+u.lang='zh-TW';if(voice)u.voice=voice;u.rate=.83;u.pitch=1;
+u.onstart=()=>{if(token===talk)p[1]?.classList.add('speaking')};
+u.onend=()=>{if(token===talk){p[1]?.classList.remove('speaking');setTimeout(step,320)}};
+u.onerror=()=>{if(token!==talk)return;hush();button.textContent=parts.length===1?'試聽':'🔊 念題目';out.textContent='朗讀失敗。請確認裝置已安裝臺灣中文語音。'};
+syn.speak(u)}
+step()}
+syn?.addEventListener?.('voiceschanged',voices);
+function makeId(){return crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(16)),(v,n)=>([4,6,8,10].includes(n)?'-':'')+v.toString(16).padStart(2,'0')).join('')}
+function home(){
+$('nav').hidden=true;$('details').hidden=true;$('#stars').hidden=true;$('#tools').hidden=true;
+show('<div class="hero">'+$('#bear').innerHTML+'<span class="tag">學生報到</span><h1>你是誰呢？</h1><p>請先說：「我是＿＿。」</p></div><form class="pad" id="join"><label for="name">請輸入你的名字或座號</label><div class="row" style="margin:12px 0"><input id="name" maxlength="20" required autocomplete="off" placeholder="我的名字或座號"><button class="primary">開始闖關</button></div><small>建議輸入座號。答題紀錄只保留到本次遊戲結束，請在檢討頁匯出。</small></form>');
+$('#entry').hidden=false;voices();
+$('#join').onsubmit=e=>{e.preventDefault();let name=$('#name').value.trim();if(!name){$('#name').focus();return}
+session={id:makeId(),name,start:Date.now(),answers:[],pages:[]};save();$('#who').textContent=name;$('#entry').hidden=true;$('#tools').hidden=$('nav').hidden=$('details').hidden=$('#stars').hidden=false;read()}
+}
+function download(data,type,name){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$('#transfer').onclick=async()=>{
+let data=JSON.stringify(session),name='國語闖關_'+session.start+'.json';
+try{let file=new File([data],name,{type:'application/json'});if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'國語闖關紀錄'});return}}catch(e){if(e.name==='AbortError')return}
+download(data,'application/json',name)};
+$('#leave').onclick=()=>{if(confirm('離開會清除本次紀錄和錄音，請先匯出。確定換人嗎？'))location.reload()};
+$('#voice').onchange=e=>put(prefix+'voice',e.target.value);
+$('#sample').onclick=()=>{if($('#sample').textContent.includes('停止')){hush();$('#sample').textContent='試聽'}else speak([['大家都想玩，怎麼辦呢？我們一起猜拳，輪流玩。']],$('#sample'),$('#soundmsg'))};
+home()
+
+</script></html>
